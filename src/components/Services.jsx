@@ -110,9 +110,15 @@ const Services = () => {
           >
             <h3>Ready to Level Up Your Tech Career?</h3>
             <p>Whether you're a fresher or experienced professional, I can help you achieve your goals through personalized mentoring and guidance</p>
-            <a href="mailto:pallavanand757@gmail.com?subject=Service Inquiry" className="cta-button" target="_blank" rel="noopener noreferrer">
-              Schedule a Consultation →
-            </a>
+            <div className="cta-buttons">
+              <a href="https://calendly.com/pallavanand757" className="cta-button calendar-btn" target="_blank" rel="noopener noreferrer">
+                📅 Schedule a Call →
+              </a>
+              <a href="mailto:pallavanand757@gmail.com?subject=Service Inquiry" className="cta-button email-btn" target="_blank" rel="noopener noreferrer">
+                📧 Email Me →
+              </a>
+            </div>
+            <p className="cta-note">Choose your preferred time or send me an email directly</p>
           </motion.div>
         </motion.div>
       </div>

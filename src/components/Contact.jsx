@@ -19,47 +19,53 @@ const Contact = () => {
 
           <div className="contact-content">
             <div className="contact-info">
-              <motion.div
+              <motion.a
+                href="mailto:pallavanand757@gmail.com"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="contact-card"
                 whileHover={{ scale: 1.05 }}
               >
                 <div className="contact-icon">📧</div>
                 <h3>Email</h3>
-                <a href="mailto:pallavanand757@gmail.com" target="_blank" rel="noopener noreferrer">pallavanand757@gmail.com</a>
-              </motion.div>
+                <span className="contact-link">pallavanand757@gmail.com</span>
+              </motion.a>
 
-              <motion.div
+              <motion.a
+                href="https://www.linkedin.com/in/pallav-anand-8a32a625a/"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="contact-card"
                 whileHover={{ scale: 1.05 }}
               >
                 <div className="contact-icon">💼</div>
                 <h3>LinkedIn</h3>
-                <a href="https://www.linkedin.com/in/pallav-anand-8a32a625a/" target="_blank" rel="noopener noreferrer">
-                  Connect on LinkedIn
-                </a>
-              </motion.div>
+                <span className="contact-link">Connect on LinkedIn</span>
+              </motion.a>
 
-              <motion.div
+              <motion.a
+                href="https://github.com/pallavanand305"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="contact-card"
                 whileHover={{ scale: 1.05 }}
               >
                 <div className="contact-icon">💻</div>
                 <h3>GitHub</h3>
-                <a href="https://github.com/pallavanand305" target="_blank" rel="noopener noreferrer">
-                  View My Code
-                </a>
-              </motion.div>
+                <span className="contact-link">View My Code</span>
+              </motion.a>
 
-              <motion.div
+              <motion.a
+                href="https://leetcode.com/u/KhruMSW2fR/"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="contact-card"
                 whileHover={{ scale: 1.05 }}
               >
                 <div className="contact-icon">🏆</div>
                 <h3>LeetCode</h3>
-                <a href="https://leetcode.com/u/KhruMSW2fR/" target="_blank" rel="noopener noreferrer">
-                  Coding Profile
-                </a>
-              </motion.div>
+                <span className="contact-link">Coding Profile</span>
+              </motion.a>
             </div>
 
             <div className="training-cta">

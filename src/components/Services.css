@@ -106,6 +106,29 @@
   box-shadow: 0 15px 40px rgba(108, 99, 255, 0.4);
 }
 
+.cta-buttons {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 2rem 0 1rem;
+}
+
+.calendar-btn {
+  background: linear-gradient(135deg, #6c63ff 0%, #a29bfe 100%) !important;
+}
+
+.email-btn {
+  background: linear-gradient(135deg, #a29bfe 0%, #6c63ff 100%) !important;
+}
+
+.cta-note {
+  font-size: 0.95rem;
+  color: #b0b0b0;
+  margin-top: 1rem;
+  font-style: italic;
+}
+
 @media (max-width: 768px) {
   .services-section {
     padding: 4rem 1.5rem;
@@ -125,5 +148,37 @@
 
   .services-cta h3 {
     font-size: 1.6rem;
+  }
+
+  .cta-buttons {
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+  }
+
+  .services-cta .cta-button {
+    width: 100%;
+    max-width: 300px;
+    padding: 1rem 2rem;
+    font-size: 1rem;
+  }
+
+  .cta-note {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .services-cta {
+    padding: 1.5rem 1rem;
+  }
+
+  .services-cta h3 {
+    font-size: 1.3rem;
+  }
+
+  .services-cta .cta-button {
+    padding: 0.9rem 1.5rem;
+    font-size: 0.95rem;
   }
 }

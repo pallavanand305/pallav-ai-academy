@@ -1,0 +1,191 @@
+================================================================
+📋 LINKEDIN PROFILE - WEBSITE/PORTFOLIO SECTION
+================================================================
+
+Copy this URL and paste it in LinkedIn's "Website" or "Contact Info" section:
+
+[YOUR NETLIFY URL - e.g., https://pallav-anand.netlify.app]
+
+================================================================
+📝 LINKEDIN ABOUT SECTION - Copy & Paste
+================================================================
+
+🚀 AI Engineer & Corporate Trainer | Python Backend | GenAI & MLOps Expert
+
+With 3+ years of corporate experience (including Amazon) and 5+ years total experience, I specialize in building enterprise AI systems, scalable backend solutions, and empowering developers through technical training.
+
+💼 WHAT I DO:
+• AI/ML Engineering: LLMs, RAG Systems, Agentic AI, Langchain
+• Backend Development: Python, FastAPI, Django, REST APIs, Microservices  
+• Cloud & DevOps: AWS, Docker, Kubernetes, CI/CD Pipelines
+• MLOps: MLflow, Airflow, SageMaker, ML Infrastructure
+• Data Engineering: Kafka, Spark, PostgreSQL, MongoDB
+
+🎓 MENTORED 500+ STUDENTS & PROFESSIONALS
+
+🤝 SERVICES I OFFER:
+✅ 1:1 Personalized Mentoring
+✅ Career Guidance & Interview Preparation
+✅ LinkedIn & Naukri Profile Optimization  
+✅ Technical Training (Python, FastAPI, GenAI, MLOps, AWS)
+✅ Resume Review & Job Search Strategies
+
+📚 EDUCATION:
+• M.Tech in Computer Science - Galgotias University (2025)
+• B.Tech in Computer Science - KIIT University (2020)
+
+💡 Looking for career guidance, interview preparation, or 1:1 mentorship?
+
+📧 Reach out: pallavanand757@gmail.com
+🌐 Portfolio: [YOUR NETLIFY URL]
+
+Let's connect if you need technical training, career guidance, or AI/ML consulting!
+
+================================================================
+🔗 HOW TO ADD YOUR PORTFOLIO TO LINKEDIN
+================================================================
+
+OPTION 1: Add to Featured Section (RECOMMENDED)
+1. Go to your LinkedIn profile
+2. Scroll to "Featured" section
+3. Click "+" (Add featured)
+4. Select "Add a link"
+5. Paste your Netlify URL
+6. Add title: "My Portfolio - AI Engineer & Corporate Trainer"
+7. Description: "View my projects, skills, experience, and services"
+8. Click "Save"
+
+OPTION 2: Add to Contact Info
+1. Click "Contact info" on your profile
+2. Under "Websites", click "Add website"
+3. Select "Portfolio" or "Other"
+4. Paste your Netlify URL
+5. Click "Save"
+
+OPTION 3: Add to About Section (Works Best!)
+1. Edit your "About" section
+2. Add this line at the end:
+   "🌐 Portfolio: [YOUR NETLIFY URL]"
+3. The URL will become clickable automatically
+
+================================================================
+✅ VERIFIED - ALL LINKS WORK
+================================================================
+
+Your portfolio has these clickable social links in the Hero section:
+✅ LinkedIn: https://www.linkedin.com/in/pallav-anand-8a32a625a/
+✅ GitHub: https://github.com/pallavanand305
+✅ LeetCode: https://leetcode.com/u/KhruMSW2fR/
+✅ Email: pallavanand757@gmail.com
+
+All links have:
+✓ target="_blank" - Opens in new tab
+✓ rel="noopener noreferrer" - Security best practice
+✓ Hover animations
+✓ Mobile-friendly touch targets
+
+================================================================
+📱 MOBILE OPTIMIZATION DONE
+================================================================
+
+✅ Responsive design for all screen sizes
+✅ Touch-friendly buttons (min 48px tap targets)
+✅ Readable text on mobile (optimized font sizes)
+✅ Proper spacing and padding
+✅ No horizontal scroll
+✅ Smooth animations work on mobile
+✅ All sections stack properly on small screens
+
+Tested breakpoints:
+• Desktop: 1200px+
+• Tablet: 768px - 1199px  
+• Mobile: 320px - 767px
+
+================================================================
+🎯 WHAT'S IN YOUR PORTFOLIO
+================================================================
+
+1. Hero Section
+   - Your name and professional headline
+   - 4 clickable social links (LinkedIn, GitHub, LeetCode, Email)
+   - Call-to-action buttons
+
+2. About Section
+   - Professional story
+   - 500+ students mentored stat
+
+3. Skills Section
+   - 6 technical categories
+   - All your expertise areas
+
+4. Services Section (5 services)
+   - Technical Training
+   - 1:1 Mentoring ⭐ NEW
+   - Interview Preparation
+   - Profile Optimization  
+   - Career Guidance
+
+5. Experience Section
+   - 3+ years corporate timeline
+   - Freelance work
+
+6. Projects Section
+   - 6 featured projects
+   - Tech stacks
+
+7. Education Section
+   - M.Tech & B.Tech
+   - 10 certifications
+
+8. Contact Section
+   - 4 contact methods
+   - 10 service offerings
+   - Email CTA button
+
+================================================================
+🚀 YOUR NETLIFY DEPLOYMENT
+================================================================
+
+Your portfolio is deployed at:
+[ADD YOUR NETLIFY URL HERE AFTER DEPLOYMENT]
+
+To find your URL:
+1. Go to https://app.netlify.com/
+2. Click on your site
+3. Copy the URL from the top
+
+Example: https://pallav-anand.netlify.app
+
+================================================================
+💬 SHARING YOUR PORTFOLIO
+================================================================
+
+Use these messages when sharing:
+
+FOR LINKEDIN POST:
+"🚀 Excited to share my updated portfolio!
+
+As an AI Engineer & Corporate Trainer with 500+ students mentored, I've built this showcase of my work in:
+• GenAI & RAG Systems
+• Python Backend Development
+• MLOps & Cloud Architecture
+
+Also offering 1:1 mentoring, career guidance, and interview preparation for aspiring tech professionals.
+
+Check it out: [YOUR NETLIFY URL]
+
+#AI #MachineLearning #GenAI #Python #Backend #Career #Mentorship"
+
+FOR EMAIL SIGNATURE:
+Pallav Anand
+AI Engineer & Corporate Trainer
+📧 pallavanand757@gmail.com
+🌐 [YOUR NETLIFY URL]
+💼 LinkedIn: https://www.linkedin.com/in/pallav-anand-8a32a625a/
+
+FOR RESUME:
+Portfolio: [YOUR NETLIFY URL]
+LinkedIn: https://www.linkedin.com/in/pallav-anand-8a32a625a/
+GitHub: https://github.com/pallavanand305
+
+================================================================

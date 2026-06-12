@@ -16,6 +16,17 @@ const Services = () => {
       ]
     },
     {
+      icon: '🤝',
+      title: '1:1 Mentoring',
+      description: 'Personalized one-on-one mentoring tailored to your career goals',
+      features: [
+        'Personalized learning path',
+        'Direct access to mentor',
+        'Real-time problem solving',
+        'Career roadmap planning'
+      ]
+    },
+    {
       icon: '💼',
       title: 'Interview Preparation',
       description: 'Comprehensive interview prep for AI/ML, Backend, and Cloud roles',
@@ -98,8 +109,8 @@ const Services = () => {
             transition={{ duration: 0.6, delay: 0.3 }}
           >
             <h3>Ready to Level Up Your Tech Career?</h3>
-            <p>Whether you're a fresher or experienced professional, I can help you achieve your goals</p>
-            <a href="mailto:pallavanand757@gmail.com?subject=Service Inquiry" className="cta-button">
+            <p>Whether you're a fresher or experienced professional, I can help you achieve your goals through personalized mentoring and guidance</p>
+            <a href="mailto:pallavanand757@gmail.com?subject=Service Inquiry" className="cta-button" target="_blank" rel="noopener noreferrer">
               Schedule a Consultation →
             </a>
           </motion.div>

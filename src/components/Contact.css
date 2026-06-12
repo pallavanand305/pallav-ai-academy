@@ -147,6 +147,16 @@
 
   .contact-info {
     grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .contact-card {
+    padding: 2rem 1.5rem;
+  }
+
+  .contact-card a {
+    font-size: 0.95rem;
+    word-break: break-word;
   }
 
   .training-cta {
@@ -154,10 +164,67 @@
   }
 
   .training-cta h3 {
-    font-size: 1.6rem;
+    font-size: 1.5rem;
+  }
+
+  .training-cta p {
+    font-size: 1rem;
   }
 
   .training-cta ul {
     text-align: left;
+    padding: 0 0.5rem;
+  }
+
+  .training-cta li {
+    font-size: 0.95rem;
+    padding: 0.6rem 0;
+    padding-left: 1.8rem;
+  }
+
+  .training-button {
+    padding: 1rem 2rem;
+    font-size: 1rem;
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .footer p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-section {
+    padding: 3rem 1rem;
+  }
+
+  .contact-card {
+    padding: 1.5rem 1rem;
+  }
+
+  .contact-icon {
+    font-size: 2.5rem;
+  }
+
+  .contact-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .training-cta {
+    padding: 1.5rem 1rem;
+  }
+
+  .training-cta h3 {
+    font-size: 1.3rem;
+  }
+
+  .training-cta li {
+    font-size: 0.9rem;
+    padding-left: 1.5rem;
+  }
+
+  .training-cta li::before {
+    font-size: 1.1rem;
   }
 }

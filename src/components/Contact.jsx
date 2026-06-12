@@ -25,7 +25,7 @@ const Contact = () => {
               >
                 <div className="contact-icon">📧</div>
                 <h3>Email</h3>
-                <a href="mailto:pallavanand757@gmail.com">pallavanand757@gmail.com</a>
+                <a href="mailto:pallavanand757@gmail.com" target="_blank" rel="noopener noreferrer">pallavanand757@gmail.com</a>
               </motion.div>
 
               <motion.div
@@ -71,12 +71,13 @@ const Contact = () => {
                 <li>Cloud & DevOps (AWS, Docker, Kubernetes)</li>
                 <li>MLOps & AI Infrastructure</li>
                 <li>Enterprise Architecture & Best Practices</li>
+                <li>1:1 Mentoring & Personalized Guidance</li>
                 <li>Interview Preparation & Cracking Strategies</li>
                 <li>LinkedIn Profile Optimization</li>
                 <li>Naukri.com Profile Enhancement</li>
                 <li>Resume Review & Career Guidance</li>
               </ul>
-              <a href="mailto:pallavanand757@gmail.com?subject=Training & Career Guidance Inquiry" className="training-button">
+              <a href="mailto:pallavanand757@gmail.com?subject=Training & Career Guidance Inquiry" className="training-button" target="_blank" rel="noopener noreferrer">
                 Get Started →
               </a>
             </div>
